@@ -1,0 +1,7 @@
+﻿threshold,accepted,retry_answered,intercepted_wrong,missed_wrong,intercepted_correct,intercepted_uncertain,intercepted_not_supported,initial_refusals,total_retry
+0,24,0,0,5,0,0,0,36,36
+0.4,23,1,0,5,0,1,1,36,37
+0.5,22,2,0,5,1,1,1,36,38
+0.6,16,8,3,2,4,1,4,36,44
+0.7,11,13,4,1,8,1,5,36,49
+0.8,9,15,4,1,10,1,5,36,51

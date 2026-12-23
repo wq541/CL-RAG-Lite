@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "questions": {
+    "train": 300,
+    "dev": 50,
+    "test": 60
+  },
+  "train_distractors": 150,
+  "trial": {"questions": {"train": 30, "dev": 10}, "distractors": 15},
+  "evidence_tokens": 768,
+  "encoder": "intfloat/multilingual-e5-small",
+  "projection": 128,
+  "temperature": 0.05,
+  "epochs": 5,
+  "lr": 0.001,
+  "top_k": 10,
+  "evidence": 3,
+  "thresholds": [
+    0,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "coverage_drop": 0.02,
+  "lambda_pair": 0.5
+}

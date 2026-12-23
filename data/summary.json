@@ -1,0 +1,220 @@
+{
+  "groups": {
+    "A": {
+      "correct": 0,
+      "wrong": 2,
+      "uncertain": 0,
+      "answered": 2,
+      "reviewed": 2,
+      "accuracy": 0.0,
+      "coverage": 0.03333333333333333,
+      "hallucination": 1.0,
+      "calls": 1,
+      "generation_ms": 604.8073333333333,
+      "EM": 0.0,
+      "F1": 0.0024366471734892786,
+      "refusals": 58,
+      "total_calls": 60
+    },
+    "B": {
+      "correct": 24,
+      "wrong": 2,
+      "uncertain": 0,
+      "answered": 26,
+      "reviewed": 26,
+      "accuracy": 0.4,
+      "coverage": 0.43333333333333335,
+      "hallucination": 0.07692307692307693,
+      "calls": 1,
+      "generation_ms": 637.1828333333333,
+      "EM": 0.0,
+      "F1": 0.18019923419838013,
+      "unsupported": 0.15384615384615385,
+      "refusals": 34,
+      "total_calls": 60,
+      "R@3": 0.9166666666666666,
+      "R@10": 0.95,
+      "MRR@10": 0.8178240740740741
+    },
+    "C": {
+      "correct": 31,
+      "wrong": 11,
+      "uncertain": 4,
+      "answered": 46,
+      "reviewed": 46,
+      "accuracy": 0.5166666666666667,
+      "coverage": 0.7666666666666667,
+      "hallucination": 0.2391304347826087,
+      "calls": 1.6,
+      "generation_ms": 1028.3175,
+      "EM": 0.0,
+      "F1": 0.2140092204025311,
+      "unsupported": 0.3695652173913043,
+      "refusals": 14,
+      "total_calls": 96,
+      "R@3": 0.7166666666666667,
+      "R@10": 0.8166666666666667,
+      "MRR@10": 0.6593518518518519
+    }
+  },
+  "retrieval": {
+    "baseline": {
+      "R@3": 0.9166666666666666,
+      "R@10": 0.95,
+      "MRR@10": 0.8178240740740741
+    },
+    "before_reranking": {
+      "R@3": 0.7333333333333333,
+      "R@10": 0.8166666666666667,
+      "MRR@10": 0.6560185185185186
+    },
+    "after_reranking": {
+      "R@3": 0.7166666666666667,
+      "R@10": 0.8166666666666667,
+      "MRR@10": 0.6593518518518519
+    }
+  },
+  "p0": {
+    "n": 60,
+    "mismatches": 0,
+    "actions": {
+      "rewrite": 22,
+      "rewrite_abstention": 14,
+      "accept": 24
+    },
+    "retry_outcomes": {
+      "wrong": 6,
+      "abstain": 14,
+      "correct": 13,
+      "uncertain": 3
+    }
+  },
+  "p1": {
+    "fact": {
+      "positive": "correct",
+      "negative": [
+        "wrong"
+      ],
+      "positive_stats": {
+        "n": 18,
+        "mean": 0.7377996328804228,
+        "median": 0.7595296502113342,
+        "minimum": 0.45275190472602844,
+        "maximum": 0.9225043654441833
+      },
+      "negative_stats": {
+        "n": 5,
+        "mean": 0.6419633865356446,
+        "median": 0.5871958136558533,
+        "minimum": 0.5707816481590271,
+        "maximum": 0.8537812829017639
+      },
+      "excluded": 1,
+      "pairs": 90,
+      "roc_auc": 0.7111111111111111
+    },
+    "evidence_label": {
+      "positive": "supported",
+      "negative": [
+        "insufficient",
+        "contradiction"
+      ],
+      "positive_stats": {
+        "n": 18,
+        "mean": 0.7377996328804228,
+        "median": 0.7595296502113342,
+        "minimum": 0.45275190472602844,
+        "maximum": 0.9225043654441833
+      },
+      "negative_stats": {
+        "n": 6,
+        "mean": 0.5464911895493666,
+        "median": 0.5813154578208923,
+        "minimum": 0.06913020461797714,
+        "maximum": 0.8537812829017639
+      },
+      "excluded": 0,
+      "pairs": 108,
+      "roc_auc": 0.7592592592592593
+    }
+  },
+  "thresholds": [
+    {
+      "threshold": 0,
+      "accepted": 24,
+      "retry_answered": 0,
+      "intercepted_wrong": 0,
+      "missed_wrong": 5,
+      "intercepted_correct": 0,
+      "intercepted_uncertain": 0,
+      "intercepted_not_supported": 0,
+      "initial_refusals": 36,
+      "total_retry": 36
+    },
+    {
+      "threshold": 0.4,
+      "accepted": 23,
+      "retry_answered": 1,
+      "intercepted_wrong": 0,
+      "missed_wrong": 5,
+      "intercepted_correct": 0,
+      "intercepted_uncertain": 1,
+      "intercepted_not_supported": 1,
+      "initial_refusals": 36,
+      "total_retry": 37
+    },
+    {
+      "threshold": 0.5,
+      "accepted": 22,
+      "retry_answered": 2,
+      "intercepted_wrong": 0,
+      "missed_wrong": 5,
+      "intercepted_correct": 1,
+      "intercepted_uncertain": 1,
+      "intercepted_not_supported": 1,
+      "initial_refusals": 36,
+      "total_retry": 38
+    },
+    {
+      "threshold": 0.6,
+      "accepted": 16,
+      "retry_answered": 8,
+      "intercepted_wrong": 3,
+      "missed_wrong": 2,
+      "intercepted_correct": 4,
+      "intercepted_uncertain": 1,
+      "intercepted_not_supported": 4,
+      "initial_refusals": 36,
+      "total_retry": 44
+    },
+    {
+      "threshold": 0.7,
+      "accepted": 11,
+      "retry_answered": 13,
+      "intercepted_wrong": 4,
+      "missed_wrong": 1,
+      "intercepted_correct": 8,
+      "intercepted_uncertain": 1,
+      "intercepted_not_supported": 5,
+      "initial_refusals": 36,
+      "total_retry": 49
+    },
+    {
+      "threshold": 0.8,
+      "accepted": 9,
+      "retry_answered": 15,
+      "intercepted_wrong": 4,
+      "missed_wrong": 1,
+      "intercepted_correct": 10,
+      "intercepted_uncertain": 1,
+      "intercepted_not_supported": 5,
+      "initial_refusals": 36,
+      "total_retry": 51
+    }
+  ],
+  "bplus": {
+    "status": "pending",
+    "retry_requests": 34,
+    "planned_calls": 94
+  }
+}

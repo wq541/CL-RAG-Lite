@@ -1,0 +1,25 @@
+﻿qid,row,initial,score,fact,evidence_label,review_id
+test-c11a8a94428e9284afec,48,Kampuni ya Microsoft ina miaka 49.,0.06913020461797714,uncertain,insufficient,60b491e1f2ff1a47c1d0bedf
+test-4ee9dd3a21a59de63c3c,25,"Wimbo wa kwanza wa Keyshia Miesha Cole unaitwaje ""Never"".",0.45275190472602844,correct,supported,b49e0733f458524d70124bbb
+test-d635edfe204814919f43,55,Jeff Koinange alisomea Chuo Kikuu cha New York.,0.5077760219573975,correct,supported,166e7378103cbe048a49dacf
+test-7800ab1942cfbed379e2,33,"Shahamu ni sehemu ya chakula pamoja na wanga, protini na vitamini.",0.5263699293136597,correct,supported,5f7bf63c4c60200d73dcf418
+test-6affe3ad83bcdfef17e8,30,Mheshimiwa Paul Joseph Ngei alizaliwa katika New York City.,0.5707816481590271,wrong,contradiction,952d48d2bacfa4afc45de08e
+test-ed55830f4a73c0430eec,59,Uwanja wa nyumbani wa klabu ya Gör Mahia ni mji mkuu wa Nairobi.,0.5754351019859314,wrong,insufficient,b9b8a02fb394d618f6d36078
+test-becd9f1ca4cf031dbf16,47,Mifereji mingi.,0.5787720680236816,correct,supported,172eab846d59432180697f0e
+test-fb93f870cf97de7516d9,60,Klabu ya Gormahia ilianzishwa mwaka 1929.,0.5871958136558533,wrong,insufficient,5300b1e78b5305e47b7c9d0d
+test-64dfcad25cb1907144e4,29,Nimrod Elireheemah Mkono alizaliwa katika kijiji cha Busegwe.,0.606174886226654,correct,supported,236277ae690a67374199c711
+test-264658809633d44b1d4a,12,Watu watu.,0.622623085975647,wrong,contradiction,d7b457706c75dbb51c6fbebb
+test-c497c884d7e1741f119e,49,Kaburi la Yesu liko Yerusalemu.,0.6236437559127808,correct,supported,59d2aaaecd389816f52eecd2
+test-7aebb0f17f6f7bf68151,34,Jeff Koinange alizaliwa nchini Kenya.,0.6623079776763916,correct,supported,006087c1d529a6a37f2046f9
+test-a26b2a56b996a4409512,42,Mji wa St. Petersburg inapatikana katika nchi ya Russia.,0.6798808574676514,correct,supported,3866f41a1457fa8f552a2976
+test-5fbf5c7da05c90969009,27,Elisha Cuthbert alizaliwa Canada.,0.722678005695343,correct,supported,f770aebaaece2073a1232379
+test-73d50d0b9ef6f995886e,32,Osama bin Mohammed bin Awad bin Laden alizaliwa Saudi Arabia.,0.7963812947273254,correct,supported,7fe58d467ce54116cc4dc31c
+test-cb8f399a2c3dd13ca004,53,"Uprotestanti ni aina ya Ukristo iliyotokana na Kanisa Katoliki huko Ulaya Kaskazini katika karne XVI kufuatana na tapo la kidini na la kisiasa maarufu kwa jina la ""Matengenezo ya Kiprotestanti"".",0.838246762752533,correct,supported,0e4a636f107937651ea8eca8
+test-60e0daeb4b7a11ec9247,28,Joachim Kimario alianza muziki mwaka 2003.,0.8537812829017639,wrong,insufficient,ece8f535747cf3139cf07f3a
+test-07d086a0fab46b585021,3,Mwaka 1943.,0.8708471059799194,correct,supported,487281d03849ffc988bfddc2
+test-cb47086bd3bdae4cec4e,52,"Kitenzi ni istilabi ya sarufi kwa maneno yanayotaja matendo kama vile kufanya, kwenda, kulala, kupiga, kuishi na kadhalika.",0.8733941316604614,correct,supported,3e09dc6a69cdf0a2d9d0a651
+test-4dd4afbde586e282ce0b,24,Pepe Kallé alizaliwa mwaka 1951.,0.8841266632080078,correct,supported,75cdc15cf0f4f214bbc36694
+test-3cc3bc8716da520569c3,19,Oliver N'Goma alizaliwa mwaka 1959.,0.9073618054389954,correct,supported,3b910e357f9e553757dfa023
+test-e21032122ab7e2c214ce,57,Mwaka alizaliwa 1955.,0.9081354737281799,correct,supported,a6315e4b780fafd5183abd1c
+test-95e2120f3661f1f3ad36,38,Michael Wamalwa Kijana alifariki mwaka 2003.,0.9190403819084167,correct,supported,0629cebdb894c722bba80ed4
+test-499a794cc63bc526d78e,23,Kieran Trippier alizaliwa mwaka 1990.,0.9225043654441833,correct,supported,0b0ebca0793c685ef568ff23

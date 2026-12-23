@@ -1,0 +1,60 @@
+{"qid": "test-034856da3d3f670ab4ec", "b": "Sina ushahidi wa kutosha.", "answer": "Jibu: Sina ushahidi wa kutosha.", "fact": "uncertain", "support": "insufficient", "retried": true}
+{"qid": "test-07584063c89729350de9", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-07d086a0fab46b585021", "b": "Mwaka 1943.", "answer": "Mwaka 1943.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-086dbe80918d90d33375", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-08805cd864e4d7b6f719", "b": "Sina ushahidi wa kutosha.", "answer": "KCPE ilianza mwaka 1985.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-0aedaf77a13a4fe25df1", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-19d1d0edd15a5f365332", "b": "Sina ushahidi wa kutosha.", "answer": "Jibu: Nchi ya Côte d'Ivoire ina idadi ya watu 23,919,000 mwaka 2014.", "fact": "uncertain", "support": "supported", "retried": true}
+{"qid": "test-1b4439c7ec8905250d16", "b": "Sally McLellan alijiunga na riadha mwaka 2001.", "answer": "Sally McLellan alijiunga na riadha mwaka 2001.", "fact": "correct", "support": "insufficient", "retried": false}
+{"qid": "test-1cf2eb5c7d67995d731a", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-1e88e635e9b8fec9085c", "b": "Sina ushahidi wa kutosha.", "answer": "Mheshimiwa Paul Joseph Ngei alizaliwa mnamo 18 Oktoba 1923 na akafa mnamo 15 Agosti 2004. Hivyo, alikuwa kizuizini kwa miaka 80.", "fact": "wrong", "support": "insufficient", "retried": true}
+{"qid": "test-218f0b718ec8b34a5dbd", "b": "Sina ushahidi wa kutosha.", "answer": "Jibu: \"Judge Not\" na \"One Cup of Coffee\".", "fact": "wrong", "support": "insufficient", "retried": true}
+{"qid": "test-264658809633d44b1d4a", "b": "Sina ushahidi wa kutosha.", "answer": "Kofi Annan ana watoto watatu.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-294debd46fb610e62853", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-2b609401a1e1e259fc2d", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-2c345e680b19b454167a", "b": "Wade Williams alizaliwa tar. 24 Desemba 1961.", "answer": "Wade Williams alizaliwa tar. 24 Desemba 1961.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-366928092371d0762516", "b": "Mwaka 1990.", "answer": "Mwaka 1990.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-3afe294e6f8e72f34698", "b": "Hillary Clinton alizaliwa 26 Oktoba 1947.", "answer": "Hillary Clinton alizaliwa 26 Oktoba 1947.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-3b2c745497a1321100a5", "b": "Zimbabwe ilipata uhuru mwaka 1980.", "answer": "Zimbabwe ilipata uhuru mwaka 1980.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-3cc3bc8716da520569c3", "b": "Oliver N'Goma alizaliwa mwaka 1959.", "answer": "Oliver N'Goma alizaliwa mwaka 1959.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-3ce77cda6b907f11bdcf", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-40a0e52547700266ed8d", "b": "Sina ushahidi wa kutosha.", "answer": "Jibu: William Henry Gates III.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-43755a93892cef7addfa", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-499a794cc63bc526d78e", "b": "Mwaka 1990.", "answer": "Mwaka 1990.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-4dd4afbde586e282ce0b", "b": "Pepe Kallé alizaliwa mwaka 1951.", "answer": "Pepe Kallé alizaliwa mwaka 1951.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-4ee9dd3a21a59de63c3c", "b": "Wimbo wa kwanza wa Keyshia Miesha Cole unaitwaje \"Never\".", "answer": "Wimbo wa kwanza wa Keyshia Miesha Cole unaitwaje \"Never\".", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-5eab6396bb680a2eecdc", "b": "Sina ushahidi wa kutosha.", "answer": "Jibu: Nairobi ina idadi ya watu 3,138,295.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-5fbf5c7da05c90969009", "b": "Elisha Cuthbert alizaliwa nchini Kanada.", "answer": "Elisha Cuthbert alizaliwa nchini Kanada.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-60e0daeb4b7a11ec9247", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-64dfcad25cb1907144e4", "b": "Nimrod Elireheemah Mkono alizaliwa katika kijiji cha Busegwe.", "answer": "Nimrod Elireheemah Mkono alizaliwa katika kijiji cha Busegwe.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-6affe3ad83bcdfef17e8", "b": "Mheshimiwa Paul Joseph Ngei alizaliwa katika sehemu ya Kiima Kimwe karibu na mji wa Machakos nchini Kenya.", "answer": "Mheshimiwa Paul Joseph Ngei alizaliwa katika sehemu ya Kiima Kimwe karibu na mji wa Machakos nchini Kenya.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-72ca0f2376a17281fecc", "b": "Sina ushahidi wa kutosha.", "answer": "Mmiliki wa klabu ya Chelsea ni Roman Abramovich.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-73d50d0b9ef6f995886e", "b": "Osama bin Mohammed bin Awad bin Laden alizaliwa katika mji wa Granada.", "answer": "Osama bin Mohammed bin Awad bin Laden alizaliwa katika mji wa Granada.", "fact": "wrong", "support": "contradiction", "retried": false}
+{"qid": "test-7800ab1942cfbed379e2", "b": "Maana ya shahamu ni sehemu ya chakula pamoja na wanga, protini na vitamini.", "answer": "Maana ya shahamu ni sehemu ya chakula pamoja na wanga, protini na vitamini.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-7aebb0f17f6f7bf68151", "b": "Jeff Koinange alizaliwa nchini Kenya.", "answer": "Jeff Koinange alizaliwa nchini Kenya.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-86d995b30f71b3d513c0", "b": "Mario Brega alikuwa na urefu wa futi sita.", "answer": "Mario Brega alikuwa na urefu wa futi sita.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-8ecb5bcfcd3387263278", "b": "Sina ushahidi wa kutosha.", "answer": "Ushahidi [1] unatambua Emeagwali alizaliwa tarehe 23 Agosti 1954. Hivyo, Philip Emeagwali ana miaka 69.", "fact": "uncertain", "support": "insufficient", "retried": true}
+{"qid": "test-90f127b262d3c40fd07d", "b": "Sina ushahidi wa kutosha.", "answer": "Watu 3,000 walipoteza maisha.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-95e2120f3661f1f3ad36", "b": "Michael Wamalwa Kijana alifariki mwaka 2003.", "answer": "Michael Wamalwa Kijana alifariki mwaka 2003.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-a05add20ba14897d2c00", "b": "Sina ushahidi wa kutosha.", "answer": "Toni Kroos anacheza kama kiungo.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-a0778636613d9fef9392", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-a22079cc9b4be7eba562", "b": "Sina ushahidi wa kutosha.", "answer": "Mkoa wa Njombe uko na wakazi 702,097.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-a26b2a56b996a4409512", "b": "Sina ushahidi wa kutosha.", "answer": "Jibu: Mji wa St. Petersburg inapatikana katika Urusi.", "fact": "correct", "support": "supported", "retried": true}
+{"qid": "test-ac9ea85a709c067aa4e9", "b": "Sina ushahidi wa kutosha.", "answer": "Jibu: Sina ushahidi wa kutosha.", "fact": "uncertain", "support": "insufficient", "retried": true}
+{"qid": "test-aede012d2e596d33a5a6", "b": "Mlima Teide una urefu wa mita 3,718.", "answer": "Mlima Teide una urefu wa mita 3,718.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-b62d9fbf128dea98c9d2", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-be0b2892156ff4599408", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-becd9f1ca4cf031dbf16", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-c11a8a94428e9284afec", "b": "Sina ushahidi wa kutosha.", "answer": "Kampuni ya Microsoft ina miaka 49.", "fact": "uncertain", "support": "insufficient", "retried": true}
+{"qid": "test-c497c884d7e1741f119e", "b": "Kaburi la Yesu liko Yerusalemu.", "answer": "Kaburi la Yesu liko Yerusalemu.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-c65f203fae15736c36f4", "b": "Chuo kikuu cha Princeton.", "answer": "Chuo kikuu cha Princeton.", "fact": "correct", "support": "insufficient", "retried": false}
+{"qid": "test-c6ef39f5344a42fd4084", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-cb47086bd3bdae4cec4e", "b": "Kitenzi ni istilabi ya sarufi kwa maneno yanayotaja matendo kama vile kufanya, kwenda, kulala, kupiga, kuishi na kadhalika.", "answer": "Kitenzi ni istilabi ya sarufi kwa maneno yanayotaja matendo kama vile kufanya, kwenda, kulala, kupiga, kuishi na kadhalika.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-cb8f399a2c3dd13ca004", "b": "Uprotestanti ni aina ya Ukristo iliyotokana na Kanisa Katoliki huko Ulaya Kaskazini katika karne XVI kufuatana na tapo la kidini na la kisiasa maarufu kwa jina la \"Matengenezo ya Kiprotestanti\".", "answer": "Uprotestanti ni aina ya Ukristo iliyotokana na Kanisa Katoliki huko Ulaya Kaskazini katika karne XVI kufuatana na tapo la kidini na la kisiasa maarufu kwa jina la \"Matengenezo ya Kiprotestanti\".", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-d5762ec39e89135b034e", "b": "Sina ushahidi wa kutosha.", "answer": "Sina ushahidi wa kutosha.", "fact": null, "support": null, "retried": true}
+{"qid": "test-d635edfe204814919f43", "b": "Jeff Koinange alisomea Chuo Kikuu cha Nairobi.", "answer": "Jeff Koinange alisomea Chuo Kikuu cha Nairobi.", "fact": "wrong", "support": "contradiction", "retried": false}
+{"qid": "test-d669d4c804dda72b8000", "b": "Sina ushahidi wa kutosha.", "answer": "Tshimanga Kalala Assosa alizaliwa katika mji wa Kamina uliopo Jimbo la Shaba huko Jamhuri ya Kidemokrasia ya Kongo.", "fact": "uncertain", "support": "supported", "retried": true}
+{"qid": "test-e21032122ab7e2c214ce", "b": "Mwaka alizaliwa 1955.", "answer": "Mwaka alizaliwa 1955.", "fact": "correct", "support": "supported", "retried": false}
+{"qid": "test-e7adae37e5b44021483e", "b": "Sina ushahidi wa kutosha.", "answer": "Fidla iligunduliwa nchini Ulaya ya Kusini.", "fact": "wrong", "support": "supported", "retried": true}
+{"qid": "test-ed55830f4a73c0430eec", "b": "Sina ushahidi wa kutosha.", "answer": "Uwanja wa nyumbani wa klabu ya Gör Mahia ni mji mkuu wa Nairobi.", "fact": "wrong", "support": "insufficient", "retried": true}
+{"qid": "test-fb93f870cf97de7516d9", "b": "Klabu ya Gör Mahia ilianzishwa mwaka 1968.", "answer": "Klabu ya Gör Mahia ilianzishwa mwaka 1968.", "fact": "correct", "support": "supported", "retried": false}

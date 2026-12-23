@@ -1,0 +1,145 @@
+{
+  "version": "1.0-design",
+  "seed": 42,
+  "language": {
+    "question": "sw",
+    "answer": "sw",
+    "evidence": [
+      "sw",
+      "en"
+    ]
+  },
+  "models": {
+    "encoder": "intfloat/multilingual-e5-base",
+    "reranker": "BAAI/bge-reranker-v2-m3",
+    "verifier": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "translation": "facebook/nllb-200-distilled-600M",
+    "generator": "Qwen/Qwen3-8B"
+  },
+  "splits": {
+    "train": [
+      1924,
+      1353
+    ],
+    "dev": [
+      252,
+      165
+    ],
+    "test": [
+      498,
+      357
+    ],
+    "afriqa": [
+      270,
+      264
+    ]
+  },
+  "translation": {
+    "source": "swh_Latn",
+    "target": "eng_Latn",
+    "max_input_tokens": 512,
+    "unit": "sentence",
+    "beams": 4
+  },
+  "chunk": {
+    "target_tokens": 320,
+    "overlap_tokens": 48,
+    "pair_max_tokens": 512,
+    "query_max_tokens": 96
+  },
+  "retrieval": {
+    "dim": 768,
+    "metric": "IndexFlatIP",
+    "pool": "masked_mean_l2",
+    "candidate_sources": 10,
+    "context_sources": 3,
+    "extra_sources": 3,
+    "temperature": 0.05,
+    "negatives": {
+      "random": 2,
+      "hard": 2
+    },
+    "mine_depth": 30
+  },
+  "rerank": {
+    "loss": "pairwise_logistic",
+    "threshold_grid": [
+      null,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ]
+  },
+  "verify": {
+    "labels": [
+      "entailment",
+      "neutral",
+      "contradiction"
+    ],
+    "lambda_pair": 0.5,
+    "support_grid": [
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "contradiction_grid": [
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "max_rewrites": 1,
+    "abstain": "Sina ushahidi wa kutosha."
+  },
+  "generate": {
+    "enable_thinking": false,
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "max_input_tokens": 3072,
+    "evidence_tokens": 2048,
+    "batch": 1
+  },
+  "train": {
+    "precision": "bf16",
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1,
+    "gradient_checkpointing": true,
+    "encoder": {
+      "lr": 0.00002,
+      "epochs": 3,
+      "micro_batch": 2,
+      "accum": 8,
+      "unit": "question",
+      "unfreeze_last": 4
+    },
+    "reranker": {
+      "lr": 0.00001,
+      "epochs": 2,
+      "micro_batch": 1,
+      "accum": 16,
+      "unit": "pair_of_pairs",
+      "unfreeze_last": 4
+    },
+    "verifier": {
+      "lr": 0.00001,
+      "epochs": 3,
+      "micro_batch": 2,
+      "accum": 8,
+      "unit": "qa_group",
+      "unfreeze_last": 4
+    }
+  },
+  "evaluation": {
+    "recall_k": [
+      3,
+      10
+    ],
+    "mrr_k": 10,
+    "bootstrap": 2000,
+    "coverage_drop_limit": 0.02
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "signature": "894d9447faa78a72fbd7d021234b178e04c7a1b8fa2d6e46f93e919b4f1c7774",
+  "threshold": 0,
+  "selection_metric": "EM, then F1, then fewer calls (automatic proxies)",
+  "grid": [
+    {
+      "threshold": 0,
+      "EM": 0.02,
+      "F1": 0.22916736857913328,
+      "coverage": 0.84,
+      "calls": 1.5,
+      "generation_ms": 949.9308
+    },
+    {
+      "threshold": 0.4,
+      "EM": 0.02,
+      "F1": 0.2167864161981809,
+      "coverage": 0.8,
+      "calls": 1.52,
+      "generation_ms": 958.888
+    },
+    {
+      "threshold": 0.5,
+      "EM": 0.02,
+      "F1": 0.1769915444033091,
+      "coverage": 0.64,
+      "calls": 1.6,
+      "generation_ms": 1006.5812
+    },
+    {
+      "threshold": 0.6,
+      "EM": 0.02,
+      "F1": 0.1542033522033522,
+      "coverage": 0.48,
+      "calls": 1.7,
+      "generation_ms": 1098.719
+    },
+    {
+      "threshold": 0.7,
+      "EM": 0.02,
+      "F1": 0.14497258297258298,
+      "coverage": 0.4,
+      "calls": 1.74,
+      "generation_ms": 1134.1194
+    },
+    {
+      "threshold": 0.8,
+      "EM": 0.0,
+      "F1": 0.09292063492063492,
+      "coverage": 0.22,
+      "calls": 1.86,
+      "generation_ms": 1208.8546000000001
+    }
+  ],
+  "baseline": {
+    "EM": 0.02,
+    "F1": 0.14132487773664243,
+    "coverage": 0.5,
+    "calls": 1,
+    "generation_ms": 637.5914
+  },
+  "status": "selected"
+}

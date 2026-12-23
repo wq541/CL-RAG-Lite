@@ -1,0 +1,6 @@
+# Reuse the CUDA PyTorch installed in the CompShare image.
+transformers==4.57.6
+sentencepiece>=0.2.0,<0.3
+protobuf>=4.25,<7
+numpy>=1.26,<2.5
+matplotlib>=3.8,<4

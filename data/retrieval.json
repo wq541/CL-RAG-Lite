@@ -1,0 +1,47 @@
+{
+  "english_before": {
+    "R@3": 0.8181818181818182,
+    "R@10": 0.8363636363636363,
+    "MRR@10": 0.7248484848484849,
+    "covered_questions": 55,
+    "total_questions": 60,
+    "missed_at_10": 9
+  },
+  "english_after": {
+    "R@3": 0.6181818181818182,
+    "R@10": 0.7090909090909091,
+    "MRR@10": 0.5945454545454546,
+    "covered_questions": 55,
+    "total_questions": 60,
+    "missed_at_10": 16
+  },
+  "before_reranking": {
+    "R@3": 0.7333333333333333,
+    "R@10": 0.8166666666666667,
+    "MRR@10": 0.6560185185185184,
+    "covered_questions": 60,
+    "total_questions": 60,
+    "missed_at_10": 11
+  },
+  "after_reranking": {
+    "R@3": 0.7166666666666667,
+    "R@10": 0.8166666666666667,
+    "MRR@10": 0.6593518518518519,
+    "covered_questions": 60,
+    "total_questions": 60,
+    "missed_at_10": 11
+  },
+  "english_sources": 337,
+  "all_sources": 357,
+  "baseline": {
+    "R@3": 0.9166666666666666,
+    "R@10": 0.95,
+    "MRR@10": 0.8178240740740741,
+    "covered_questions": 60,
+    "total_questions": 60,
+    "missed_at_10": 3
+  },
+  "threshold": 0,
+  "gate_status": "selected",
+  "english_coverage": 0.9439775910364145
+}

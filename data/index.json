@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "baseline": "lite-v5",
+  "gate": 0,
+  "provenance": "archived",
+  "language": "sw",
+  "encoder": "multilingual-e5-base",
+  "generator": "Qwen3-8B",
+  "projection": 128,
+  "heads_sha256": "9b73171d37bea05ba9070991c67b1e2578a38475b71d392eecad6632e3abaab6",
+  "archive_sha256": "b20c1097e63033d1b122f3387bd1baecb86b121997f056d416cfd05ea0d66774",
+  "files": {
+    "audit.json": "76767f5269be01a80711ccf8dd907379ae867ed52f332078221aa63fac17357c",
+    "summary.json": "23ebb71391846fba01acbd0f0d6a6d8ca82f811b230d63bf5c6dd5d60ccfd4b8",
+    "p0_decisions.csv": "dc1457204e83112598e15284f3cb31a0a3026bfb3bc5e16c75c881f5ad6d7b38",
+    "p1_initial.csv": "8c5dd4f45a22141139552b946e663148da0a0887a49c2c511ddfb995fef181ec",
+    "p1_grid.csv": "f0b8df95f9f5cf97534c49cf8e222a69f296c4915a8dc8a3d8b3e8da28f29655",
+    "bplus_pending.jsonl": "8a9e13821168fd6d037a0821f4c17bfaa46e3ad34a50bccb3b91c2c4eac81c86",
+    "replay.jsonl": "87f5a38bc0cf568309be695ad08f7c33d211448aac2adef7f6fdd9c2d295f7fb",
+    "training.json": "ae1e9327ae748e4fb090a98ba9ad85480f67057dca654b8fd7f74999fe146d6f",
+    "dev_gate.json": "aa1932e5b3b5a51d117582cd45ebbbbf39e8aac7ff3f92896b7172463d0b8426",
+    "retrieval.json": "6b443b82d70171cca525eaae3b78bf8cf809cdde4e9bf5c7a2e65ceafaa5a9e4",
+    "experiment_v5.jsonl": "d44e9f966d13767bba74411db128c07d3d24db8b7c8b267d72e730c3603c7059",
+    "application_v1.jsonl": "f5fc236f39338888ab8b64240b4fdd167bcd73778934cc2fe529afe2930105c0"
+  }
+}

@@ -1,0 +1,13 @@
+* text=auto eol=lf
+# Archive digests and cache identities depend on the original bytes.
+inference.py -text
+replay_api.py -text
+translations.py -text
+tests/*.py -text
+clrag/** -text
+design/** -text
+data/** -text
+experiments/v5/** -text
+ui/** -text
+weights/*.pt binary
+*.html -text

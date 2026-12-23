@@ -1,0 +1,5 @@
+gradio==5.49.1
+huggingface-hub==0.36.0
+fastapi==0.119.1
+pydantic==2.11.10
+uvicorn>=0.30,<1
